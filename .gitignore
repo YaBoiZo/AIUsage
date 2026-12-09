@@ -1,0 +1,24 @@
+# Build output
+build/
+build-clt/
+*.app
+__pycache__/
+*.pyc
+.DS_Store
+xcuserdata/
+
+# Screenshots, mockups and renders hold real usage numbers and plan names
+previews/
+widget/*.png
+*.mov
+*.mp4
+*.gif
+
+# Local backups
+widget-backup-*/
+
+# Never commit collected usage data or credentials
+state.json
+*.jsonl
+auth.json
+*.env
