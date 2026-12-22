@@ -1,4 +1,4 @@
-<p align="center"><img src="icon/AppIcon-1024.png" width="128" alt="AI Usage icon"></p>
+<p align="center"><img src="docs/banner.svg" width="640" alt="Animated illustration of Claude, Codex and Grok limit bars running down and refilling"></p>
 
 <h1 align="center">AI Usage</h1>
 
