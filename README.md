@@ -42,3 +42,7 @@ Then delete `AI Usage Menu.app` and `AI Usage.app` from `/Applications`, and the
 ## More
 
 [How it works](docs/HOW-IT-WORKS.md): where each number comes from, iPhone setup, adding another AI, alerts and troubleshooting.
+
+## License
+
+[MIT](LICENSE)
